@@ -1,0 +1,19 @@
+﻿Business,Receipt number,Date,Received from,Account number,Customer address,Description 1,Amount 1,Description 2,Amount 2,Description 3,Amount 3,Description 4,Amount 4,Description 5,Amount 5,Description 6,Amount 6,Total due,Amount paid,Balance,Payment method,Reference,Received by,Notes
+"Bright Steps Music Studio
+48 Elm Street, Portland, OR 97201
+(555) 016-4410 · lessons@example.com",PR-2027-0141,01/08/2027,Emily Johnson,ST-208,"88 Birch Ave, Apt 2, Portland, OR 97203","Piano lessons, January 2027 (4 x 45 minutes)",160.00,Spring recital fee,25.00,"Lesson book, level 2",14.50,,,,,,,199.50,$199.50,0.00,Card,Auth 058213,Karen Mills,
+"Bright Steps Music Studio
+48 Elm Street, Portland, OR 97201
+(555) 016-4410 · lessons@example.com",PR-2027-0142,01/08/2027,Robert Novak,ST-214,"19 Maple Court, Portland, OR 97202","Guitar lessons, January 2027 (4 x 30 minutes)",120.00,,,,,,,,,,,120.00,$60.00,60.00,Check,Check #1187,Karen Mills,Balance of $60.00 due by January 31.
+"Bright Steps Music Studio
+48 Elm Street, Portland, OR 97201
+(555) 016-4410 · lessons@example.com",PR-2027-0143,01/09/2027,Aisha Patel,ST-219,"300 Mill Road, Portland, OR 97209","Violin lessons, January 2027 (4 x 45 minutes)",160.00,"Instrument rental, January",35.00,,,,,,,,,195.00,$195.00,0.00,Bank transfer,Ref 7731,Karen Mills,
+"Bright Steps Music Studio
+48 Elm Street, Portland, OR 97201
+(555) 016-4410 · lessons@example.com",PR-2027-0144,01/09/2027,Daniel Okafor,ST-222,"55 Hill Road, Portland, OR 97211","Drum lessons, January 2027 (4 x 30 minutes)",120.00,,,,,,,,,,,120.00,$120.00,0.00,Cash,,Karen Mills,
+"Bright Steps Music Studio
+48 Elm Street, Portland, OR 97201
+(555) 016-4410 · lessons@example.com",PR-2027-0145,01/10/2027,Sophie Martin,ST-230,"7 Ocean View Road, Portland, OR 97219","Voice lessons, January 2027 (4 x 45 minutes)",160.00,,,,,,,,,,,160.00,$160.00,0.00,Card,Auth 061904,Karen Mills,
+"Bright Steps Music Studio
+48 Elm Street, Portland, OR 97201
+(555) 016-4410 · lessons@example.com",PR-2027-0146,01/10/2027,Liam O'Brien,ST-233,"12 Pine Street, Portland, OR 97204","Piano lessons, January 2027 (4 x 30 minutes)",120.00,Spring recital fee,25.00,,,,,,,,,145.00,$145.00,0.00,Bank transfer,Ref 7790,Karen Mills,

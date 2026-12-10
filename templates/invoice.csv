@@ -1,0 +1,10 @@
+﻿From,Invoice number,Invoice date,Due date,Customer ID,Bill to,Reference,Description 1,Qty 1,Unit price 1,Amount 1,Description 2,Qty 2,Unit price 2,Amount 2,Description 3,Qty 3,Unit price 3,Amount 3,Description 4,Qty 4,Unit price 4,Amount 4,Description 5,Qty 5,Unit price 5,Amount 5,Description 6,Qty 6,Unit price 6,Amount 6,Description 7,Qty 7,Unit price 7,Amount 7,Description 8,Qty 8,Unit price 8,Amount 8,Description 9,Qty 9,Unit price 9,Amount 9,Description 10,Qty 10,Unit price 10,Amount 10,Subtotal,Tax,Total,Payment terms,Notes
+"Ortega Web Studio
+48 Elm Street, Portland, OR 97201
+billing@example.com",INV-2026-031,12/01/2026,12/31/2026,C-1042,"Lakeside Dental
+Attn: Accounts Payable
+900 Shore Road, Portland, OR 97209",,"Website maintenance, November",1,450.00,450.00,Content updates (hours),3,85.00,255.00,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,705.00,0.00,$705.00,Net 30. Pay by bank transfer or check payable to Ortega Web Studio.,
+"Ortega Web Studio
+48 Elm Street, Portland, OR 97201
+billing@example.com",INV-2026-032,12/01/2026,12/31/2026,C-1077,"Pine Street Bakery
+12 Pine Street, Portland, OR 97204",,Online ordering page setup,1,"1,200.00","1,200.00",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1,200.00",0.00,"$1,200.00",Net 30. Pay by bank transfer or check payable to Ortega Web Studio.,Thank you for choosing us.

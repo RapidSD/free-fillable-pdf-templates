@@ -1,0 +1,6 @@
+﻿Buyer,PO number,PO date,Deliver by,Payment terms,Vendor,Ship to,Shipping method,Requested by,Department,Item 1,Description 1,Qty 1,Unit price 1,Amount 1,Item 2,Description 2,Qty 2,Unit price 2,Amount 2,Item 3,Description 3,Qty 3,Unit price 3,Amount 3,Item 4,Description 4,Qty 4,Unit price 4,Amount 4,Item 5,Description 5,Qty 5,Unit price 5,Amount 5,Item 6,Description 6,Qty 6,Unit price 6,Amount 6,Item 7,Description 7,Qty 7,Unit price 7,Amount 7,Item 8,Description 8,Qty 8,Unit price 8,Amount 8,Item 9,Description 9,Qty 9,Unit price 9,Amount 9,Subtotal,Tax,Shipping,Total
+"Riverside Facilities Inc.
+300 Mill Road, Dayton, OH 45402",PO-5521,12/02/2026,12/16/2026,Net 30,"Allied Janitorial Supply
+77 Commerce Way
+Columbus, OH 43215","Riverside Facilities - Warehouse B
+310 Mill Road, Dayton, OH 45402",Ground,Tom Reyes,Operations,JS-220,"Paper towels, case of 12",10,38.50,385.00,JS-415,"Floor cleaner, 1 gallon",6,14.25,85.50,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,470.50,34.11,25.00,$529.61

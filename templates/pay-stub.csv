@@ -1,0 +1,25 @@
+﻿Employer,Employee name,Employee ID,Pay date,Pay period,Pay frequency,Payment method,Employee address,Job title,Advice number,Earnings 1,Hours 1,Rate 1,Earnings current 1,Earnings YTD 1,Earnings 2,Hours 2,Rate 2,Earnings current 2,Earnings YTD 2,Earnings 3,Hours 3,Rate 3,Earnings current 3,Earnings YTD 3,Earnings 4,Hours 4,Rate 4,Earnings current 4,Earnings YTD 4,Earnings 5,Hours 5,Rate 5,Earnings current 5,Earnings YTD 5,Deduction 1,Deduction current 1,Deduction YTD 1,Deduction 2,Deduction current 2,Deduction YTD 2,Deduction 3,Deduction current 3,Deduction YTD 3,Deduction 4,Deduction current 4,Deduction YTD 4,Deduction 5,Deduction current 5,Deduction YTD 5,Deduction 6,Deduction current 6,Deduction YTD 6,Deduction 7,Deduction current 7,Deduction YTD 7,Deduction 8,Deduction current 8,Deduction YTD 8,Gross pay,Total deductions,Net pay,Gross pay YTD,Total deductions YTD,Net pay YTD,Notes
+"Northwind Supply Co.
+2200 Commerce Drive, Columbus, OH 43215
+(555) 010-2200",Aisha Patel,E-1043,12/11/2026,11/22/2026 to 12/05/2026,Every two weeks,Direct deposit ****4821,"27 Willow Lane
+Columbus, OH 43206",Warehouse Associate,DD-0025-1043,Regular,80.00,21.50,"1,720.00","43,000.00",Overtime,4.00,32.25,129.00,"1,677.00",,,,,,,,,,,,,,,,Federal income tax,133.72,"3,225.45",Social Security,109.37,"2,638.22",Medicare,25.58,617.00,State income tax,66.86,"1,612.73",Health insurance,85.00,"2,125.00",401(k) retirement,92.45,"2,233.85",,,,,,,"1,849.00",512.98,"$1,336.02","44,677.00","12,452.25","32,224.75",Paid time off balance: 46.0 hours. Questions about this statement: payroll@example.com
+"Northwind Supply Co.
+2200 Commerce Drive, Columbus, OH 43215
+(555) 010-2200",James Chen,E-1050,12/11/2026,11/22/2026 to 12/05/2026,Every two weeks,Direct deposit ****1176,"8 Brook Street, Apt 3
+Columbus, OH 43215",Staff Accountant,DD-0025-1050,Salary,,,"2,500.00","62,500.00",,,,,,,,,,,,,,,,,,,,,Federal income tax,183.20,"4,580.00",Social Security,149.73,"3,743.25",Medicare,35.02,875.44,State income tax,91.60,"2,290.00",Health insurance,85.00,"2,125.00",401(k) retirement,125.00,"3,125.00",,,,,,,"2,500.00",669.55,"$1,830.45","62,500.00","16,738.69","45,761.31",Paid time off balance: 46.0 hours. Questions about this statement: payroll@example.com
+"Northwind Supply Co.
+2200 Commerce Drive, Columbus, OH 43215
+(555) 010-2200",Maria Gonzalez,E-1012,12/11/2026,11/22/2026 to 12/05/2026,Every two weeks,Direct deposit ****9034,"140 Cedar Street
+Columbus, OH 43204",Sales Manager,DD-0025-1012,Salary,,,"3,150.00","78,750.00",,,,,,,,,,,,,,,,,,,,,Federal income tax,229.80,"5,745.00",Social Security,187.86,"4,696.50",Medicare,43.94,"1,098.38",State income tax,114.90,"2,872.50",Health insurance,120.00,"3,000.00",401(k) retirement,157.50,"3,937.50",,,,,,,"3,150.00",854.00,"$2,296.00","78,750.00","21,349.88","57,400.12",Paid time off balance: 46.0 hours. Questions about this statement: payroll@example.com
+"Northwind Supply Co.
+2200 Commerce Drive, Columbus, OH 43215
+(555) 010-2200",Daniel Okafor,E-1061,12/11/2026,11/22/2026 to 12/05/2026,Every two weeks,Check,"55 Hill Road
+Grove City, OH 43123",Warehouse Lead,CHK-20411,Regular,80.00,25.00,"2,000.00","50,000.00",Overtime,6.00,37.50,225.00,"3,300.00",,,,,,,,,,,,,,,,Federal income tax,159.50,"3,810.80",Social Security,130.51,"3,118.60",Medicare,30.52,729.35,State income tax,79.75,"1,905.40",Health insurance,120.00,"3,000.00",401(k) retirement,111.25,"2,665.00",,,,,,,"2,225.00",631.53,"$1,593.47","53,300.00","15,229.15","38,070.85",Paid time off balance: 46.0 hours. Questions about this statement: payroll@example.com
+"Northwind Supply Co.
+2200 Commerce Drive, Columbus, OH 43215
+(555) 010-2200",Sophie Martin,E-1077,12/11/2026,11/22/2026 to 12/05/2026,Every two weeks,Direct deposit ****3350,"7 Ocean View Road
+Westerville, OH 43081",Bookkeeper,DD-0025-1077,Regular,64.00,24.00,"1,536.00","38,400.00",,,,,,,,,,,,,,,,,,,,,Federal income tax,109.94,"2,748.40",Social Security,89.96,"2,249.05",Medicare,21.04,525.99,State income tax,54.97,"1,374.20",Health insurance,85.00,"2,125.00",401(k) retirement,76.80,"1,920.00",,,,,,,"1,536.00",437.71,"$1,098.29","38,400.00","10,942.64","27,457.36",Paid time off balance: 46.0 hours. Questions about this statement: payroll@example.com
+"Northwind Supply Co.
+2200 Commerce Drive, Columbus, OH 43215
+(555) 010-2200",Liam O'Brien,E-1080,12/11/2026,11/22/2026 to 12/05/2026,Every two weeks,Direct deposit ****6602,"19 Maple Court
+Dublin, OH 43017",Delivery Driver,DD-0025-1080,Regular,80.00,20.00,"1,600.00","40,000.00",Overtime,2.00,30.00,60.00,"1,200.00",,,,,,,,,,,,,,,,Federal income tax,119.36,"2,961.20",Social Security,97.65,"2,422.65",Medicare,22.84,566.59,State income tax,59.68,"1,480.60",Health insurance,85.00,"2,125.00",401(k) retirement,83.00,"2,060.00",,,,,,,"1,660.00",467.53,"$1,192.47","41,200.00","11,616.04","29,583.96",Paid time off balance: 46.0 hours. Questions about this statement: payroll@example.com
